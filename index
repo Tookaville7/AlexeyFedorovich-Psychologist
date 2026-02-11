@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Psycholog – Alexey</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+    <h1>Psycholog Alexey</h1>
+    <p>Wsparcie, rozwój, transformacja</p>
+    <a href="#kontakt" class="btn-primary">Umów konsultację</a>
+</header>
+
+<section id="o-mnie" class="container">
+    <h2>O mnie</h2>
+    <p>Nazywam się Alexey. Jestem psychologiem klinicznym z pasją do wspierania ludzi w trudnych momentach życia...</p>
+</section>
+
+<section id="oferta" class="container">
+    <h2>Oferta</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Terapia indywidualna</h3>
+            <p>Spotkania terapeutyczne w bezpiecznej przestrzeni.</p>
+        </div>
+
+        <div class="card">
+            <h3>Coaching rozwojowy</h3>
+            <p>Praca nad celami, poczuciem sensu i pewnością siebie.</p>
+        </div>
+
+        <div class="card">
+            <h3>Wsparcie online</h3>
+            <p>Sesje przez video – dla osób z każdego miejsca.</p>
+        </div>
+    </div>
+</section>
+
+<section id="opinie" class="container">
+    <h2>Opinie</h2>
+    <blockquote>“Dzięki terapii z Alexey’em odzyskałem spokój i motywację.” – Klient</blockquote>
+</section>
+
+<section id="kontakt" class="container">
+    <h2>Kontakt</h2>
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Twoje imię" required>
+        <input type="email" id="email" placeholder="Twój email" required>
+        <textarea id="message" placeholder="Treść wiadomości" required></textarea>
+        <button type="submit" class="btn-primary">Wyślij</button>
+    </form>
+    <p id="status"></p>
+</section>
+
+<footer>
+    <p>&copy; 2026 Alexey – Psycholog</p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
